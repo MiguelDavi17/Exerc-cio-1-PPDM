@@ -209,8 +209,8 @@ fun main() {
 class Pessoa(val nome: String, val idade: Int)
 
 fun main() {
-    val pessoa1 = Pessoa("Alice", 25)
-    val pessoa2 = Pessoa("Bob", 30)
+    val pessoa1 = Pessoa("Messi", 39)
+    val pessoa2 = Pessoa("Ronaldo", 41)
 
     println("Pessoa 1: Nome = ${pessoa1.nome}, Idade = ${pessoa1.idade}")
     println("Pessoa 2: Nome = ${pessoa2.nome}, Idade = ${pessoa2.idade}")
@@ -224,8 +224,8 @@ class Pessoa(val nome: String, val idade: Int) {
 }
 
 fun main() {
-    val pessoa1 = Pessoa("Alice", 25)
-    val pessoa2 = Pessoa("Bob", 30)
+    val pessoa1 = Pessoa("Messi", 39)
+    val pessoa2 = Pessoa("Cristiano", 41)
 
     pessoa1.saudacao()
     pessoa2.saudacao()
